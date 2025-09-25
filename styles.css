@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+html, body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #ffffff;
+}
+
+/* Card wrapper for forms */
+.card {
+  background: #f9fafb;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Input fields */
+.stTextInput > div > div > input {
+  width: 92% !important;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  /* border: 1px solid rgba(0, 0, 0, 0.12); */
+  font-size: 16px;
+}
+.stTextInput > div > div > input:focus {
+  /* border: 1px solid #4f46e5; */
+  outline: none;
+ 
+}
+
+/* Buttons */
+.stButton > button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: darkblue;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.stButton > button:hover {
+  background: linear-gradient(90deg, #4f46e5, #3730a3);
+}
+
+/* Secondary button */
+.stButton.secondary > button {
+  background: #0b1020 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Messages */
+.error {
+  color: #ef4444;
+  font-size: 14px;
+  text-align: center;
+}
+.info {
+  color: #10b981;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card {
+    max-width: 90%;
+    padding: 20px;
+  }
+  .header h1 {
+    font-size: 24px;
+  }
+}
+
+/* Spinner */
+.spinner {
+  border: 3px solid #f3f3f3; /* Light grey */
+  border-top: 3px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+span {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
